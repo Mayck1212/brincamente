@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="965" height="261" viewBox="8 1 965 261">
+<g transform="translate(18 14) scale(1.05)">
+<path d="M151 235 C118 235 98 218 98 192 C64 196 44 174 49 148 C26 130 32 101 55 86 C48 56 74 34 103 40 C119 15 145 23 158 45 C174 19 203 20 217 44 C247 35 271 57 263 84 C290 99 292 129 269 148 C279 173 258 196 228 191 C229 218 207 235 177 235 Z" fill="#EAF5F5" stroke="#165E63" stroke-width="12" stroke-linejoin="round"/>
+<path d="M151 48 C143 69 151 86 148 105 C145 124 126 129 126 149 C126 171 145 179 143 204" fill="none" stroke="#76B7B2" stroke-width="7" stroke-linecap="round"/>
+<path d="M160 49 C175 67 169 84 178 99 C188 116 207 117 208 136 C210 152 196 165 204 184" fill="none" stroke="#76B7B2" stroke-width="7" stroke-linecap="round"/>
+<path d="M76 146 C98 146 101 119 125 119 C149 119 151 151 175 151 C199 151 201 117 226 105" fill="none" stroke="#F06B4F" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76 146 C98 146 101 119 125 119 C149 119 151 151 175 151 C199 151 201 117 226 105" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
+<circle cx="76" cy="146" r="10" fill="#7B61C9" stroke="#FFFFFF" stroke-width="4"/><circle cx="125" cy="119" r="9" fill="#45B7C5" stroke="#FFFFFF" stroke-width="4"/><circle cx="175" cy="151" r="9" fill="#F3BE44" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M231 71 l7 14 15 2 -11 10 3 15 -14 -8 -13 8 3 -15 -11 -10 15 -2z" fill="#F3BE44" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+<text x="330" y="191" font-family="Arial, sans-serif" font-size="104" font-weight="700" fill="#165E63">Brinca</text><text x="655" y="191" font-family="Arial, sans-serif" font-size="104" font-weight="700" fill="#F06B4F">Mente</text>
+</svg>
